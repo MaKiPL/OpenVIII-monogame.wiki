@@ -15,7 +15,7 @@
   * Default: -1
     * Sets loop start point for ogg files it is detected automatically. -1 means no loop or autodetect for ogg. Example: 0 means loop from start of sound.
 ## Read From Memory for adpcm audio.
-`public Ffcc(Buffer_Data buffer_Data, byte[] headerData, string datafilename, int loopstart = -1)`
+`public Ffcc(Buffer_Data buffer_Data, byte[] headerData, string datafilename, int loopstart = -1)`<br/>
 Because the bufferdata won't exist after this is ran FfccMode.PROCESS_ALL is forced for this constructor. So the entire sound is processed and the extra bits are disposed of at one time. AVMediaType.AVMEDIA_TYPE_AUDIO is forced because this only works with audio right now.
 * Buffer_Data buffer_Data
   * byte[] data in a struct with other important adpcm sound data.
