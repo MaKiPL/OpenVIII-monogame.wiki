@@ -17,6 +17,7 @@
 ## Read From Memory for adpcm audio.
 `public Ffcc(Buffer_Data buffer_Data, byte[] headerData, string datafilename, int loopstart = -1)`<br/>
 Because the bufferdata won't exist after this is ran FfccMode.PROCESS_ALL is forced for this constructor. So the entire sound is processed and the extra bits are disposed of at one time. AVMediaType.AVMEDIA_TYPE_AUDIO is forced because this only works with audio right now.
+### Arguments
 * Buffer_Data buffer_Data
   * byte[] data in a struct with other important adpcm sound data.
 * byte[] headerData
