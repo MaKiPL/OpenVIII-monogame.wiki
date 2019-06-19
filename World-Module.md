@@ -6,10 +6,10 @@ This page contains various information about the world module used in OpenVIII.
 * Index: ```Memory.MODULE_WORLD_DEBUG```
 
 ### Ingame-Controls
-* WASD - Translate along X- and Y-axis
+* WASD or Left-Thumbstick - Translate along X- and Y-axis
 * +/- - Increase / decrease movement speed 
 * \* - reset movement speed
-* Mouse - Change camera direction
+* Mouse or Right-Thumbstick - Change camera direction
 
 ### Initializing
 // TODO
