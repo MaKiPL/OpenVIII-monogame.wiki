@@ -16,3 +16,6 @@ This page contains various information about the world module used in OpenVIII.
 
 ### Rendering
 // TODO
+
+#### Additional Information
+* [Detailed information about the wmx.obj / overworld](http://wiki.ffrtt.ru/index.php/FF8/WorldMap_wmx)
