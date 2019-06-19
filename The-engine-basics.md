@@ -15,7 +15,7 @@ Every module has inner modules (just like vanilla). There modules are:
 * FFOpeningModule/FFDemoModule -> this is MODULE_OVERTURE_DEBUG
 * FFMainMenuModule -> this is [MODULE_MAINMENU_DEBUG](https://github.com/MaKiPL/OpenVIII/wiki/Menu-Module)
 * FFFieldModule -> MODULE_FIELD_DEBUG
-* FFBattleDirector -> MODULE_BATTLE_DEBUG 
+* FFBattleDirector -> [MODULE_BATTLE_DEBUG](https://github.com/MaKiPL/OpenVIII/wiki/Battle-module)
 * FFWorldModule -> [MODULE_WORLD_DEBUG](https://github.com/MaKiPL/OpenVIII/wiki/World-Module)
 * FFBattleTransitionModule -> NOT YET IMPLEMENTED
 * FFMenuModule -> ???
