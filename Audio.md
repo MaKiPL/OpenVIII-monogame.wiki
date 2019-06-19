@@ -18,9 +18,9 @@ This page contains various information about the audio engine used in OpenVIII.
   * audio.dat
     * Contains compressed adpcm audio data
   * *.sgt
-    * Midi music files
+    * DirectXMusic segments (they contain MIDI sequences)
   * FF8.dls
-    * Instrument file?
+    * Instrument file (Downloadable Sounds)
   * *.ogg
     * RaW music mod
     * Currently these override the midi playback if installed. I want to make it so you can choose which plays.
