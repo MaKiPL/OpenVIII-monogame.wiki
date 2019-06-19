@@ -13,11 +13,11 @@ ModuleHandler is the most important class as it's the main director of what is h
 Every module has inner modules (just like vanilla). There modules are:
 * FFInitDirector -> this is Game1.cs:Initialize()
 * FFOpeningModule/FFDemoModule -> this is MODULE_OVERTURE_DEBUG
-* FFMainMenuModule -> this is MODULE_MAINMENU_DEBUG 
+* FFMainMenuModule -> this is [MODULE_MAINMENU_DEBUG](https://github.com/MaKiPL/OpenVIII/wiki/Menu-Module)
 * FFFieldModule -> MODULE_FIELD_DEBUG
 * FFBattleDirector -> MODULE_BATTLE_DEBUG 
-* FFWorldModule -> MODULE_WORLD_DEBUG
+* FFWorldModule -> [MODULE_WORLD_DEBUG](https://github.com/MaKiPL/OpenVIII/wiki/World-Module)
 * FFBattleTransitionModule -> NOT YET IMPLEMENTED
 * FFMenuModule -> ???
-* FFCARDGAME -> NOT YET IMPLEMENTED/ tests in MODULE_CARD_TEST 
+* FFCARDGAME -> NOT YET IMPLEMENTED/ tests in MODULE_CARD_TEST _(this contains images of cards shown in game menus, not card game)_<br/>
 The modules can be switched in real-time, so you can play battle module, fight for example 10 seconds with monsters, then get immidiately into cardgame, play cardgame and then get back to battle in the state where you left it. Thanks to that you can switch what you see on the screen and still keep the logic unchanged (because given module file has no Update() and Draw() called, but already have inner module set to 'after basic initialization', so changing the module is actually changing what ```ModuleHandler:Draw()``` and ```ModuleHandler:Update()``` is calling (on which file, on what module)
