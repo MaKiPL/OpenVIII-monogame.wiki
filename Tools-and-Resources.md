@@ -1,5 +1,5 @@
 # Summary
-This page contains various tools and resources for OpenVIII. As always, this requires to own a copy of a game.
+This page contains various tools and resources for OpenVIII. As always, in order to use this tools it requires to own a copy of the original Final Fantasy 8 game.
 
 ## Tools
 * [doomtrain](https://github.com/alexfilth/doomtrain) - Editor for the kernel.bin file
