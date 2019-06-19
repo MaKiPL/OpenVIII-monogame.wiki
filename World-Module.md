@@ -9,6 +9,7 @@ This page contains various information about the world module used in OpenVIII.
 * WASD - Translate along X- and Y-axis
 * +/- - Increase / decrease movement speed 
 * \* - reset movement speed
+* Mouse - Change camera direction
 
 ### Initializing
 // TODO
