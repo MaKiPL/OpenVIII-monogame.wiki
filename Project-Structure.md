@@ -25,5 +25,5 @@ The OpenGL-subproject containts only the launcher-code of the OpenGL-application
 The DirectX-subproject containts only the launcher-code of the DirectX-application - it references core and the corresponding monogame-libraries.
 
 #### Additional Resources / Information
-* Language-Version: C#-7.0
+* Language-Version: C#-7.1
 * NuGet used for dependency-management
