@@ -1,5 +1,5 @@
 # Summary
-This page contains various information about the project architecture used in OpenVIII.
+This page contains various information about the project structure used in OpenVIII.
 
 ## Sub-Projects
 The project is separated into the following sub-projects:
