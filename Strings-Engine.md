@@ -3,7 +3,7 @@ This page contains various information about the string engine used in OpenVIII.
 
 ## Details
 * Class Tree Structure
-  * `Strings.cs`  <br/>This class contains a dictionary of the other string classes. and a method to read the `FF8StringReference` out. 
+  * `Strings.cs`  <br/>This class contains a dictionary of the other string classes, and a method to read the `FF8StringReference` out. 
     * `StringsBase.cs` <br/>This class contains methods general methods for reading strings inherited by the other classes.
       * `Strings.Mngrp.cs` <br/>This class contains methods specific to reading the strings from mngrp.bin
       * `Strings.Namedic.cs` <br/>This class contains methods specific to reading the strings from namedic.bin
