@@ -2,7 +2,8 @@
 ### Native FF8
 * TEX
 * TIM
-* LZS
+* LZZ
+* TDW
 ### Mods
 * PNG
 
@@ -37,6 +38,10 @@
 * Missing the Header
 * Used in overture.
 * 16 bit color per pixel.
+
+### TDW
+* Contains 4 bit character widths.
+* TIM Texture
 
 ### PNG
 * Using filename scanning we can swap out a native texture with a PNG.
