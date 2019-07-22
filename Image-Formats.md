@@ -2,7 +2,7 @@
 ### Native FF8
 * TEX
 * TIM
-* LZZ
+* LZS
 * TDW
 * Texl.obj
 
