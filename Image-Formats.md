@@ -4,6 +4,8 @@
 * TIM
 * LZZ
 * TDW
+* Texl.obj
+
 ### Mods
 * PNG
 
@@ -42,6 +44,9 @@
 ### TDW
 * Contains 4 bit character widths.
 * TIM Texture
+
+### Texl.obj
+* A file containing 20 high-res TIM textures for world map
 
 ### PNG
 * Using filename scanning we can swap out a native texture with a PNG.
