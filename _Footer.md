@@ -1,0 +1,1 @@
+Vanilla reverse engineering wiki: [https://wiki.ffrtt.ru/index.php?title=FF8](https://wiki.ffrtt.ru/index.php?title=FF8)
